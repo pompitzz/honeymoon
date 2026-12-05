@@ -1,0 +1,9 @@
+{
+  "name": "💍 신혼여행 12.04–12.20",
+  "short_name": "신혼여행",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#faf7f2",
+  "theme_color": "#faf7f2",
+  "lang": "ko"
+}
